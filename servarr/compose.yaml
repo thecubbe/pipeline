@@ -342,7 +342,7 @@ services:
 
   prowlarr:
     <<: *arr
-    image: lscr.io/linuxserver/prowlarr:${PROWLARR_TAG:-2.6.5}
+    image: lscr.io/linuxserver/prowlarr:${PROWLARR_TAG:-3.1.0}
     container_name: ${PROWLARR_CNTNR:-prowlarr}
     environment:
       <<: *arr_env
