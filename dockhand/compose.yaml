@@ -18,7 +18,7 @@ services:
       - dockhand
 
   dockhand:
-    image: fnsys/dockhand:${TAG:-v1.0.59}
+    image: fnsys/dockhand:${TAG:-v1.0.60}
     container_name: ${CNTNR:-dockhand}
     restart: unless-stopped
     ports:
