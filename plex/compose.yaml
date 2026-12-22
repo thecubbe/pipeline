@@ -15,5 +15,7 @@ services:
       - ${CNFG_DIR}/config:/config
       - ${TRANSCODE_DIR}/transcode:/transcode
       - ${MNT_DIR}/data/media/tv:/tv
+      - ${MNT_DIR}/data/media/tv-dubbed:/tv-dubbed
       - ${MNT_DIR}/data/media/movies:/movies
+      - ${MNT_DIR}/data/media/movies-dubbed:/movies-dubbed
     restart: unless-stopped
